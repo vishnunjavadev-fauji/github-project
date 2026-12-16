@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd">
+	<flow name="batch-job-a-1Flow" doc:id="c956e427-5b5e-480c-b7f5-f0ac5abd7ab6" >
+		<logger level="INFO" doc:name="Logger" doc:id="f5ed3863-5fb8-4caa-9528-c2f106dbc73f" />
+	</flow>
+</mule>
